@@ -132,7 +132,7 @@ const SPARK = 0.7;
 const ATTACK_SHOW = 0.25;
 
 const INVERT = true;
-const INVERT_FROM = 0.68;
+const INVERT_FROM = 0.95;
 const INVERT_MAX = 0.7;
 const FLICKER_MIN = 0.34;
 const SOS = true;
